@@ -1,4 +1,4 @@
-import { CRM } from './root/CRM';
+import { CRM } from "@/atomic-crm/root/CRM";
 
 /**
  * Application entry point
